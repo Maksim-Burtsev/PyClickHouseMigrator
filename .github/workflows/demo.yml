@@ -64,7 +64,7 @@ jobs:
           exit 1
 
       - name: Render tape
-        uses: charmbracelet/vhs-action@v2
+        uses: charmbracelet/vhs-action@v3
         with:
           path: demo/demo.tape
 
